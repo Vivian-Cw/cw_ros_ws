@@ -1,0 +1,4 @@
+Invoking command in '/home/cw/cw_ros_ws/build/cw_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/cw/cw_ros_ws/build/cw_pkg -- -j20 -l20
+Invoked command in '/home/cw/cw_ros_ws/build/cw_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/cw/cw_ros_ws/build/cw_pkg -- -j20 -l20
+Invoking command in '/home/cw/cw_ros_ws/build/cw_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/cw/cw_ros_ws/build/cw_pkg
+Invoked command in '/home/cw/cw_ros_ws/build/cw_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/cw/cw_ros_ws/build/cw_pkg

@@ -1,0 +1,237 @@
+[0.007s] Invoking command in '/home/cw/cw_ros_ws/build/cw_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/cw/cw_ros_ws/build/cw_pkg -- -j20 -l20
+[0.040s] Consolidate compiler generated dependencies of target cw_pkg__rosidl_generator_c
+[0.048s] [ 10%] Built target cw_pkg__rosidl_generator_c
+[0.048s] [ 12%] Built target cw_pkg__cpp
+[0.055s] [ 12%] Built target ament_cmake_python_copy_cw_pkg
+[0.057s] Consolidate compiler generated dependencies of target cw_pkg__rosidl_typesupport_introspection_cpp
+[0.057s] Consolidate compiler generated dependencies of target cw_pkg__rosidl_typesupport_c
+[0.058s] Consolidate compiler generated dependencies of target cw_pkg__rosidl_typesupport_introspection_c
+[0.060s] Consolidate compiler generated dependencies of target cw_pkg__rosidl_typesupport_fastrtps_c
+[0.064s] Consolidate compiler generated dependencies of target cw_pkg__rosidl_typesupport_cpp
+[0.064s] [ 23%] Built target cw_pkg__rosidl_typesupport_introspection_cpp
+[0.064s] [ 34%] Built target cw_pkg__rosidl_typesupport_c
+[0.067s] [ 44%] Built target cw_pkg__rosidl_typesupport_introspection_c
+[0.069s] Consolidate compiler generated dependencies of target cw_pkg__rosidl_typesupport_fastrtps_cpp
+[0.072s] [ 55%] Built target cw_pkg__rosidl_typesupport_cpp
+[0.073s] [ 65%] Built target cw_pkg__rosidl_typesupport_fastrtps_c
+[0.081s] [ 76%] Built target cw_pkg__rosidl_typesupport_fastrtps_cpp
+[0.099s] [ 76%] Built target cw_pkg
+[0.117s] [ 78%] Built target cw_pkg__py
+[0.128s] Consolidate compiler generated dependencies of target cw_pkg__rosidl_generator_py
+[0.138s] [ 87%] Built target cw_pkg__rosidl_generator_py
+[0.148s] Consolidate compiler generated dependencies of target cw_pkg__rosidl_typesupport_fastrtps_c__pyext
+[0.149s] Consolidate compiler generated dependencies of target cw_pkg__rosidl_typesupport_introspection_c__pyext
+[0.149s] Consolidate compiler generated dependencies of target cw_pkg__rosidl_typesupport_c__pyext
+[0.158s] [ 91%] Built target cw_pkg__rosidl_typesupport_fastrtps_c__pyext
+[0.159s] [100%] Built target cw_pkg__rosidl_typesupport_introspection_c__pyext
+[0.159s] [100%] Built target cw_pkg__rosidl_typesupport_c__pyext
+[0.230s] running egg_info
+[0.240s] writing cw_pkg.egg-info/PKG-INFO
+[0.241s] writing dependency_links to cw_pkg.egg-info/dependency_links.txt
+[0.241s] writing top-level names to cw_pkg.egg-info/top_level.txt
+[0.272s] reading manifest file 'cw_pkg.egg-info/SOURCES.txt'
+[0.273s] writing manifest file 'cw_pkg.egg-info/SOURCES.txt'
+[0.292s] [100%] Built target ament_cmake_python_build_cw_pkg_egg
+[0.301s] Invoked command in '/home/cw/cw_ros_ws/build/cw_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/cw/cw_ros_ws/build/cw_pkg -- -j20 -l20
+[0.309s] Invoking command in '/home/cw/cw_ros_ws/build/cw_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/cw/cw_ros_ws/build/cw_pkg
+[0.317s] -- Install configuration: ""
+[0.317s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/ament_index/resource_index/rosidl_interfaces/cw_pkg
+[0.317s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg
+[0.317s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action
+[0.317s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail
+[0.317s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__functions.c
+[0.317s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__type_support.h
+[0.318s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__functions.h
+[0.318s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__struct.h
+[0.318s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/count_until.h
+[0.318s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv
+[0.318s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail
+[0.318s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__functions.h
+[0.318s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__type_support.h
+[0.318s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__functions.c
+[0.318s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__struct.h
+[0.318s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/add_two_ints.h
+[0.318s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg
+[0.318s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail
+[0.318s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__functions.h
+[0.318s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__struct.h
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__type_support.h
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__functions.c
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/rosidl_generator_c__visibility_control.h
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/student.h
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/environment/library_path.sh
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/environment/library_path.dsv
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/lib/libcw_pkg__rosidl_generator_c.so
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__rosidl_typesupport_fastrtps_c.h
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__rosidl_typesupport_fastrtps_c.h
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__rosidl_typesupport_fastrtps_c.h
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/lib/libcw_pkg__rosidl_typesupport_fastrtps_c.so
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__builder.hpp
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__type_support.hpp
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__traits.hpp
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__struct.hpp
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/count_until.hpp
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail
+[0.319s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__builder.hpp
+[0.320s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__type_support.hpp
+[0.320s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__struct.hpp
+[0.320s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__traits.hpp
+[0.320s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/add_two_ints.hpp
+[0.320s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg
+[0.320s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/rosidl_generator_cpp__visibility_control.hpp
+[0.320s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail
+[0.320s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__type_support.hpp
+[0.320s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__struct.hpp
+[0.320s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__traits.hpp
+[0.320s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__builder.hpp
+[0.320s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/student.hpp
+[0.320s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__rosidl_typesupport_fastrtps_cpp.hpp
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/dds_fastrtps
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/dds_fastrtps
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__rosidl_typesupport_fastrtps_cpp.hpp
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/dds_fastrtps
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__rosidl_typesupport_fastrtps_cpp.hpp
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/lib/libcw_pkg__rosidl_typesupport_fastrtps_cpp.so
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__type_support.c
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__rosidl_typesupport_introspection_c.h
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__rosidl_typesupport_introspection_c.h
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__type_support.c
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__rosidl_typesupport_introspection_c.h
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__type_support.c
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/lib/libcw_pkg__rosidl_typesupport_introspection_c.so
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/lib/libcw_pkg__rosidl_typesupport_c.so
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__type_support.cpp
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__rosidl_typesupport_introspection_cpp.hpp
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__rosidl_typesupport_introspection_cpp.hpp
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__type_support.cpp
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg
+[0.321s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__rosidl_typesupport_introspection_cpp.hpp
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__type_support.cpp
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/lib/libcw_pkg__rosidl_typesupport_introspection_cpp.so
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/lib/libcw_pkg__rosidl_typesupport_cpp.so
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/environment/pythonpath.sh
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/environment/pythonpath.dsv
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg-0.0.1-py3.10.egg-info
+[0.322s] -- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg-0.0.1-py3.10.egg-info/dependency_links.txt
+[0.322s] -- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg-0.0.1-py3.10.egg-info/PKG-INFO
+[0.322s] -- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg-0.0.1-py3.10.egg-info/top_level.txt
+[0.322s] -- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg-0.0.1-py3.10.egg-info/SOURCES.txt
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/cw_pkg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/_cw_pkg_s.ep.rosidl_typesupport_fastrtps_c.c
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/action
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/action/_count_until.py
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/action/_count_until_s.c
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/action/__init__.py
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/cw_pkg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/libcw_pkg__rosidl_generator_py.so
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/cw_pkg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/_cw_pkg_s.ep.rosidl_typesupport_c.c
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/_cw_pkg_s.ep.rosidl_typesupport_introspection_c.c
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/__init__.py
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/srv
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/srv/_add_two_ints_s.c
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/srv/_add_two_ints.py
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/srv/__init__.py
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/msg
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/msg/_student_s.c
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/msg/_student.py
+[0.322s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/msg/__init__.py
+[0.342s] Listing '/home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg'...
+[0.342s] Listing '/home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/action'...
+[0.342s] Listing '/home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/msg'...
+[0.342s] Listing '/home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/srv'...
+[0.345s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/cw_pkg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.345s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/cw_pkg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.345s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/cw_pkg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.346s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/lib/libcw_pkg__rosidl_generator_py.so
+[0.346s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/msg/Student.idl
+[0.346s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/srv/AddTwoInts.idl
+[0.346s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/action/CountUntil.idl
+[0.346s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/msg/Student.msg
+[0.346s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/srv/AddTwoInts.srv
+[0.346s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/srv/AddTwoInts_Request.msg
+[0.346s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/srv/AddTwoInts_Response.msg
+[0.346s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/action/CountUntil.action
+[0.346s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/lib/cw_pkg/action_client.py
+[0.346s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/lib/cw_pkg/action_server.py
+[0.346s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/lib/cw_pkg/service_client.py
+[0.346s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/lib/cw_pkg/service_server.py
+[0.346s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/lib/cw_pkg/student_publisher.py
+[0.346s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/lib/cw_pkg/student_subscriber.py
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/launch
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/launch/demo.launch.py
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/ament_index/resource_index/package_run_dependencies/cw_pkg
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/ament_index/resource_index/parent_prefix_path/cw_pkg
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/environment/ament_prefix_path.sh
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/environment/ament_prefix_path.dsv
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/environment/path.sh
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/environment/path.dsv
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/local_setup.bash
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/local_setup.sh
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/local_setup.zsh
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/local_setup.dsv
+[0.347s] -- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/package.dsv
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/ament_index/resource_index/packages/cw_pkg
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/export_cw_pkg__rosidl_generator_cExport.cmake
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/export_cw_pkg__rosidl_generator_cExport-noconfig.cmake
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/export_cw_pkg__rosidl_typesupport_fastrtps_cExport.cmake
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/export_cw_pkg__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/export_cw_pkg__rosidl_generator_cppExport.cmake
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/export_cw_pkg__rosidl_typesupport_fastrtps_cppExport.cmake
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/export_cw_pkg__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/cw_pkg__rosidl_typesupport_introspection_cExport.cmake
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/cw_pkg__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/cw_pkg__rosidl_typesupport_cExport.cmake
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/cw_pkg__rosidl_typesupport_cExport-noconfig.cmake
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/cw_pkg__rosidl_typesupport_introspection_cppExport.cmake
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/cw_pkg__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/cw_pkg__rosidl_typesupport_cppExport.cmake
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/cw_pkg__rosidl_typesupport_cppExport-noconfig.cmake
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/export_cw_pkg__rosidl_generator_pyExport.cmake
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/export_cw_pkg__rosidl_generator_pyExport-noconfig.cmake
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/rosidl_cmake-extras.cmake
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.347s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.348s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/ament_cmake_export_libraries-extras.cmake
+[0.348s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/ament_cmake_export_targets-extras.cmake
+[0.348s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[0.348s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[0.348s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/cw_pkgConfig.cmake
+[0.348s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/cw_pkgConfig-version.cmake
+[0.348s] -- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/package.xml
+[30.034s] Invoked command in '/home/cw/cw_ros_ws/build/cw_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/cw/cw_ros_ws/build/cw_pkg

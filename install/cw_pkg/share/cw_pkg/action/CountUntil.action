@@ -1,0 +1,8 @@
+int32 target
+float32 period
+---
+bool success
+int32 total
+---
+int32 current
+float32 progress

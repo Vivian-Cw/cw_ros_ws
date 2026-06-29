@@ -1,0 +1,8 @@
+{
+  "package_name": "cw_pkg",
+  "non_idl_tuples": [
+    "/home/cw/cw_ros_ws/src/cw_pkg:msg/Student.msg",
+    "/home/cw/cw_ros_ws/src/cw_pkg:srv/AddTwoInts.srv",
+    "/home/cw/cw_ros_ws/src/cw_pkg:action/CountUntil.action"
+  ]
+}

@@ -1,0 +1,3 @@
+/home/cw/cw_ros_ws/build/cw_pkg/rosidl_adapter/cw_pkg:msg/Student.idl
+/home/cw/cw_ros_ws/build/cw_pkg/rosidl_adapter/cw_pkg:srv/AddTwoInts.idl
+/home/cw/cw_ros_ws/build/cw_pkg/rosidl_adapter/cw_pkg:action/CountUntil.idl

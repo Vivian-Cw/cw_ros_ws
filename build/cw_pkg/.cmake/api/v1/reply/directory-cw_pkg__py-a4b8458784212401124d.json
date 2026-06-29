@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "cw_pkg__py",
+		"source" : "/home/cw/cw_ros_ws/build/cw_pkg/cw_pkg__py"
+	}
+}

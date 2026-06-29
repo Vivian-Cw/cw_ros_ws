@@ -1,0 +1,376 @@
+[0.000000] (-) TimerEvent: {}
+[0.000167] (cw_pkg) JobQueued: {'identifier': 'cw_pkg', 'dependencies': OrderedDict()}
+[0.000326] (cw_pkg) JobStarted: {'identifier': 'cw_pkg'}
+[0.007694] (cw_pkg) JobProgress: {'identifier': 'cw_pkg', 'progress': 'cmake'}
+[0.008120] (cw_pkg) Command: {'cmd': ['/usr/bin/cmake', '/home/cw/cw_ros_ws/src/cw_pkg', '-DCMAKE_INSTALL_PREFIX=/home/cw/cw_ros_ws/install/cw_pkg'], 'cwd': '/home/cw/cw_ros_ws/build/cw_pkg', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('VSCODE_CWD', '/home/cw'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'cw'), ('LC_TIME', 'zh_CN.UTF-8'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/cw/.config/Code/clp/4841384af0eded2575184b05ab02e734.zh-cn/tcf.json","messagesFile":"/home/cw/.config/Code/clp/4841384af0eded2575184b05ab02e734.zh-cn/2901c5ac6db8a986a5666c3af51ff804d05af0d4/nls.messages.json","corruptMarkerFile":"/home/cw/.config/Code/clp/4841384af0eded2575184b05ab02e734.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"4841384af0eded2575184b05ab02e734.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/cw/.config/Code/clp/4841384af0eded2575184b05ab02e734.zh-cn/tcf.json","_cacheRoot":"/home/cw/.config/Code/clp/4841384af0eded2575184b05ab02e734.zh-cn","_resolvedLanguagePackCoreLocation":"/home/cw/.config/Code/clp/4841384af0eded2575184b05ab02e734.zh-cn/2901c5ac6db8a986a5666c3af51ff804d05af0d4","_corruptedFile":"/home/cw/.config/Code/clp/4841384af0eded2575184b05ab02e734.zh-cn/corrupted.info"}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('DEBUG', 'release'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:'), ('HOME', '/home/cw'), ('CHROME_DESKTOP', 'code.desktop'), ('DESKTOP_SESSION', 'ubuntu'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-f51d384c-1.10-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/github-desktop.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '2060'), ('LC_CTYPE', 'C.UTF-8'), ('SYSTEMD_EXEC_PID', '2252'), ('IM_CONFIG_CHECK_ENV', '1'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4875'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('VSCODE_L10N_BUNDLE_LOCATION', 'file:///home/cw/.vscode/extensions/ms-ceintl.vscode-language-pack-zh-hans-1.125.2026062000/translations/extensions/vscode.json-language-features.i18n.json'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'cw'), ('JOURNAL_STREAM', '8:10671'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('USERNAME', 'cw'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('PATH', '/opt/ros/humble/bin:/home/cw/.local/bin:/home/cw/.codex/tmp/arg0/codex-arg0WQecnE:/home/cw/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/cw/.vscode/extensions/openai.chatgpt-26.623.61825-linux-x64/bin/linux-x86_64'), ('SESSION_MANAGER', 'local/cw-Victus-by-HP-Laptop-16-d1xxx:@/tmp/.ICE-unix/2218,unix/cw-Victus-by-HP-Laptop-16-d1xxx:/tmp/.ICE-unix/2218'), ('INVOCATION_ID', '947b4720ed6f428eaf02ba82464a708a'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'C.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.13QWR3'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'Unity'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('CODEX_THREAD_ID', '019f12c1-f0dc-7b03-9fc7-d71dd17ca1a1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/cw/cw_ros_ws/build/cw_pkg'), ('VSCODE_CLI', '1'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/cw/.config/Code/CachedData/2901c5ac6db8a986a5666c3af51ff804d05af0d4'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('ELECTRON_NO_ATTACH_CONSOLE', '1'), ('LOCAL_GIT_DIRECTORY', '/usr/lib/github-desktop/resources/app/git'), ('VSCODE_PID', '8879'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.099891] (-) TimerEvent: {}
+[0.144020] (cw_pkg) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.200038] (-) TimerEvent: {}
+[0.232131] (cw_pkg) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.239930] (cw_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.300131] (-) TimerEvent: {}
+[0.304182] (cw_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.308593] (cw_pkg) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.308932] (cw_pkg) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.309499] (cw_pkg) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.312432] (cw_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.375998] (cw_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.380581] (cw_pkg) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.380805] (cw_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.381031] (cw_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.383872] (cw_pkg) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.400214] (-) TimerEvent: {}
+[0.500390] (-) TimerEvent: {}
+[0.600560] (-) TimerEvent: {}
+[0.628726] (cw_pkg) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.700694] (-) TimerEvent: {}
+[0.703223] (cw_pkg) StdoutLine: {'line': b'-- Found action_msgs: 1.2.2 (/opt/ros/humble/share/action_msgs/cmake)\n'}
+[0.736160] (cw_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.740407] (cw_pkg) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.747299] (cw_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.757793] (cw_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.770393] (cw_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.800852] (cw_pkg) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[0.800967] (-) TimerEvent: {}
+[0.823013] (cw_pkg) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.901057] (-) TimerEvent: {}
+[1.001306] (-) TimerEvent: {}
+[1.057375] (cw_pkg) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[1.101392] (-) TimerEvent: {}
+[1.201577] (-) TimerEvent: {}
+[1.301892] (-) TimerEvent: {}
+[1.357992] (cw_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.401973] (-) TimerEvent: {}
+[1.476485] (cw_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.493699] (cw_pkg) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[1.494918] (cw_pkg) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[1.502150] (-) TimerEvent: {}
+[1.515490] (cw_pkg) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[1.515616] (cw_pkg) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[1.515650] (cw_pkg) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[1.515678] (cw_pkg) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[1.530887] (cw_pkg) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[1.579218] (cw_pkg) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.602263] (-) TimerEvent: {}
+[1.603020] (cw_pkg) StdoutLine: {'line': b'-- Generating done\n'}
+[1.611023] (cw_pkg) StdoutLine: {'line': b'-- Build files have been written to: /home/cw/cw_ros_ws/build/cw_pkg\n'}
+[1.616856] (cw_pkg) CommandEnded: {'returncode': 0}
+[1.618021] (cw_pkg) JobProgress: {'identifier': 'cw_pkg', 'progress': 'build'}
+[1.618414] (cw_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/cw/cw_ros_ws/build/cw_pkg', '--', '-j20', '-l20'], 'cwd': '/home/cw/cw_ros_ws/build/cw_pkg', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('VSCODE_CWD', '/home/cw'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'cw'), ('LC_TIME', 'zh_CN.UTF-8'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/cw/.config/Code/clp/4841384af0eded2575184b05ab02e734.zh-cn/tcf.json","messagesFile":"/home/cw/.config/Code/clp/4841384af0eded2575184b05ab02e734.zh-cn/2901c5ac6db8a986a5666c3af51ff804d05af0d4/nls.messages.json","corruptMarkerFile":"/home/cw/.config/Code/clp/4841384af0eded2575184b05ab02e734.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"4841384af0eded2575184b05ab02e734.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/cw/.config/Code/clp/4841384af0eded2575184b05ab02e734.zh-cn/tcf.json","_cacheRoot":"/home/cw/.config/Code/clp/4841384af0eded2575184b05ab02e734.zh-cn","_resolvedLanguagePackCoreLocation":"/home/cw/.config/Code/clp/4841384af0eded2575184b05ab02e734.zh-cn/2901c5ac6db8a986a5666c3af51ff804d05af0d4","_corruptedFile":"/home/cw/.config/Code/clp/4841384af0eded2575184b05ab02e734.zh-cn/corrupted.info"}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('DEBUG', 'release'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:'), ('HOME', '/home/cw'), ('CHROME_DESKTOP', 'code.desktop'), ('DESKTOP_SESSION', 'ubuntu'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-f51d384c-1.10-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/github-desktop.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '2060'), ('LC_CTYPE', 'C.UTF-8'), ('SYSTEMD_EXEC_PID', '2252'), ('IM_CONFIG_CHECK_ENV', '1'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4875'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('VSCODE_L10N_BUNDLE_LOCATION', 'file:///home/cw/.vscode/extensions/ms-ceintl.vscode-language-pack-zh-hans-1.125.2026062000/translations/extensions/vscode.json-language-features.i18n.json'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'cw'), ('JOURNAL_STREAM', '8:10671'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('USERNAME', 'cw'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('PATH', '/opt/ros/humble/bin:/home/cw/.local/bin:/home/cw/.codex/tmp/arg0/codex-arg0WQecnE:/home/cw/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/cw/.vscode/extensions/openai.chatgpt-26.623.61825-linux-x64/bin/linux-x86_64'), ('SESSION_MANAGER', 'local/cw-Victus-by-HP-Laptop-16-d1xxx:@/tmp/.ICE-unix/2218,unix/cw-Victus-by-HP-Laptop-16-d1xxx:/tmp/.ICE-unix/2218'), ('INVOCATION_ID', '947b4720ed6f428eaf02ba82464a708a'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'C.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.13QWR3'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'Unity'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('CODEX_THREAD_ID', '019f12c1-f0dc-7b03-9fc7-d71dd17ca1a1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/cw/cw_ros_ws/build/cw_pkg'), ('VSCODE_CLI', '1'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/cw/.config/Code/CachedData/2901c5ac6db8a986a5666c3af51ff804d05af0d4'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('ELECTRON_NO_ATTACH_CONSOLE', '1'), ('LOCAL_GIT_DIRECTORY', '/usr/lib/github-desktop/resources/app/git'), ('VSCODE_PID', '8879'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.652244] (cw_pkg) StdoutLine: {'line': b'[  2%] Generating C code for ROS interfaces\n'}
+[1.661086] (cw_pkg) StdoutLine: {'line': b'[  4%] Generating C++ code for ROS interfaces\n'}
+[1.667011] (cw_pkg) StdoutLine: {'line': b'[  4%] Built target ament_cmake_python_copy_cw_pkg\n'}
+[1.702379] (-) TimerEvent: {}
+[1.802570] (-) TimerEvent: {}
+[1.812960] (cw_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[1.823932] (cw_pkg) StdoutLine: {'line': b'creating cw_pkg.egg-info\n'}
+[1.824090] (cw_pkg) StdoutLine: {'line': b'writing cw_pkg.egg-info/PKG-INFO\n'}
+[1.824203] (cw_pkg) StdoutLine: {'line': b'writing dependency_links to cw_pkg.egg-info/dependency_links.txt\n'}
+[1.824378] (cw_pkg) StdoutLine: {'line': b'writing top-level names to cw_pkg.egg-info/top_level.txt\n'}
+[1.824491] (cw_pkg) StdoutLine: {'line': b"writing manifest file 'cw_pkg.egg-info/SOURCES.txt'\n"}
+[1.857121] (cw_pkg) StdoutLine: {'line': b"reading manifest file 'cw_pkg.egg-info/SOURCES.txt'\n"}
+[1.857630] (cw_pkg) StdoutLine: {'line': b"writing manifest file 'cw_pkg.egg-info/SOURCES.txt'\n"}
+[1.876816] (cw_pkg) StdoutLine: {'line': b'[  4%] Built target ament_cmake_python_build_cw_pkg_egg\n'}
+[1.902691] (-) TimerEvent: {}
+[1.992159] (cw_pkg) StdoutLine: {'line': b'[  4%] Built target cw_pkg__cpp\n'}
+[1.993049] (cw_pkg) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/cw_pkg__rosidl_generator_c.dir/rosidl_generator_c/cw_pkg/action/detail/count_until__functions.c.o\n'}
+[1.993951] (cw_pkg) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/cw_pkg__rosidl_generator_c.dir/rosidl_generator_c/cw_pkg/msg/detail/student__functions.c.o\n'}
+[1.994537] (cw_pkg) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/cw_pkg__rosidl_generator_c.dir/rosidl_generator_c/cw_pkg/srv/detail/add_two_ints__functions.c.o\n'}
+[1.999473] (cw_pkg) StdoutLine: {'line': b'[ 12%] Generating C++ introspection for ROS interfaces\n'}
+[2.001015] (cw_pkg) StdoutLine: {'line': b'[ 14%] Generating C++ type support for eProsima Fast-RTPS\n'}
+[2.001539] (cw_pkg) StdoutLine: {'line': b'[ 17%] Generating C++ type support dispatch for ROS interfaces\n'}
+[2.002738] (-) TimerEvent: {}
+[2.092449] (cw_pkg) StdoutLine: {'line': b'[ 19%] Linking C shared library libcw_pkg__rosidl_generator_c.so\n'}
+[2.102935] (-) TimerEvent: {}
+[2.128966] (cw_pkg) StdoutLine: {'line': b'[ 19%] Built target cw_pkg__rosidl_generator_c\n'}
+[2.138720] (cw_pkg) StdoutLine: {'line': b'[ 21%] Generating C type support dispatch for ROS interfaces\n'}
+[2.138914] (cw_pkg) StdoutLine: {'line': b'[ 23%] Generating C type support for eProsima Fast-RTPS\n'}
+[2.139088] (cw_pkg) StdoutLine: {'line': b'[ 25%] Generating C introspection for ROS interfaces\n'}
+[2.203027] (-) TimerEvent: {}
+[2.238002] (cw_pkg) StdoutLine: {'line': b'[ 27%] Building CXX object CMakeFiles/cw_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/cw_pkg/msg/student__type_support.cpp.o\n'}
+[2.241081] (cw_pkg) StdoutLine: {'line': b'[ 29%] Building CXX object CMakeFiles/cw_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/cw_pkg/action/count_until__type_support.cpp.o\n'}
+[2.241288] (cw_pkg) StdoutLine: {'line': b'[ 31%] Building CXX object CMakeFiles/cw_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/cw_pkg/srv/add_two_ints__type_support.cpp.o\n'}
+[2.248956] (cw_pkg) StdoutLine: {'line': b'[ 34%] Building CXX object CMakeFiles/cw_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/cw_pkg/msg/detail/student__type_support.cpp.o\n'}
+[2.251336] (cw_pkg) StdoutLine: {'line': b'[ 38%] Building CXX object CMakeFiles/cw_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/cw_pkg/srv/detail/add_two_ints__type_support.cpp.o\n'}
+[2.251451] (cw_pkg) StdoutLine: {'line': b'[ 38%] Building CXX object CMakeFiles/cw_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/cw_pkg/action/detail/count_until__type_support.cpp.o\n'}
+[2.301536] (cw_pkg) StdoutLine: {'line': b'[ 40%] Building CXX object CMakeFiles/cw_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/cw_pkg/msg/detail/dds_fastrtps/student__type_support.cpp.o\n'}
+[2.303117] (-) TimerEvent: {}
+[2.304461] (cw_pkg) StdoutLine: {'line': b'[ 44%] Building CXX object CMakeFiles/cw_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/cw_pkg/srv/detail/dds_fastrtps/add_two_ints__type_support.cpp.o\n'}
+[2.304642] (cw_pkg) StdoutLine: {'line': b'[ 44%] Building CXX object CMakeFiles/cw_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/cw_pkg/action/detail/dds_fastrtps/count_until__type_support.cpp.o\n'}
+[2.360851] (cw_pkg) StdoutLine: {'line': b'[ 46%] Building CXX object CMakeFiles/cw_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/cw_pkg/srv/add_two_ints__type_support.cpp.o\n'}
+[2.361083] (cw_pkg) StdoutLine: {'line': b'[ 51%] Building CXX object CMakeFiles/cw_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/cw_pkg/msg/student__type_support.cpp.o\n'}
+[2.361170] (cw_pkg) StdoutLine: {'line': b'[ 51%] Building CXX object CMakeFiles/cw_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/cw_pkg/action/count_until__type_support.cpp.o\n'}
+[2.401421] (cw_pkg) StdoutLine: {'line': b'[ 53%] Linking CXX shared library libcw_pkg__rosidl_typesupport_c.so\n'}
+[2.403210] (-) TimerEvent: {}
+[2.431983] (cw_pkg) StdoutLine: {'line': b'[ 57%] Building C object CMakeFiles/cw_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/cw_pkg/msg/detail/student__type_support.c.o\n'}
+[2.432188] (cw_pkg) StdoutLine: {'line': b'[ 57%] Building C object CMakeFiles/cw_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/cw_pkg/srv/detail/add_two_ints__type_support.c.o\n'}
+[2.432382] (cw_pkg) StdoutLine: {'line': b'[ 59%] Building C object CMakeFiles/cw_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/cw_pkg/action/detail/count_until__type_support.c.o\n'}
+[2.433814] (cw_pkg) StdoutLine: {'line': b'[ 59%] Built target cw_pkg__rosidl_typesupport_c\n'}
+[2.468093] (cw_pkg) StdoutLine: {'line': b'[ 63%] Building CXX object CMakeFiles/cw_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/cw_pkg/srv/detail/add_two_ints__type_support_c.cpp.o\n'}
+[2.468297] (cw_pkg) StdoutLine: {'line': b'[ 63%] Building CXX object CMakeFiles/cw_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/cw_pkg/action/detail/count_until__type_support_c.cpp.o\n'}
+[2.470318] (cw_pkg) StdoutLine: {'line': b'[ 65%] Building CXX object CMakeFiles/cw_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/cw_pkg/msg/detail/student__type_support_c.cpp.o\n'}
+[2.471968] (cw_pkg) StdoutLine: {'line': b'[ 68%] Linking C shared library libcw_pkg__rosidl_typesupport_introspection_c.so\n'}
+[2.502193] (cw_pkg) StdoutLine: {'line': b'[ 68%] Built target cw_pkg__rosidl_typesupport_introspection_c\n'}
+[2.503297] (-) TimerEvent: {}
+[2.603505] (-) TimerEvent: {}
+[2.615165] (cw_pkg) StdoutLine: {'line': b'[ 70%] Linking CXX shared library libcw_pkg__rosidl_typesupport_cpp.so\n'}
+[2.650744] (cw_pkg) StdoutLine: {'line': b'[ 70%] Built target cw_pkg__rosidl_typesupport_cpp\n'}
+[2.702717] (cw_pkg) StdoutLine: {'line': b'[ 72%] Linking CXX shared library libcw_pkg__rosidl_typesupport_fastrtps_c.so\n'}
+[2.703608] (-) TimerEvent: {}
+[2.757148] (cw_pkg) StdoutLine: {'line': b'[ 72%] Built target cw_pkg__rosidl_typesupport_fastrtps_c\n'}
+[2.782243] (cw_pkg) StdoutLine: {'line': b'[ 74%] Linking CXX shared library libcw_pkg__rosidl_typesupport_introspection_cpp.so\n'}
+[2.803527] (cw_pkg) StdoutLine: {'line': b'[ 76%] Linking CXX shared library libcw_pkg__rosidl_typesupport_fastrtps_cpp.so\n'}
+[2.803683] (-) TimerEvent: {}
+[2.833828] (cw_pkg) StdoutLine: {'line': b'[ 76%] Built target cw_pkg__rosidl_typesupport_introspection_cpp\n'}
+[2.860818] (cw_pkg) StdoutLine: {'line': b'[ 76%] Built target cw_pkg__rosidl_typesupport_fastrtps_cpp\n'}
+[2.876677] (cw_pkg) StdoutLine: {'line': b'[ 76%] Built target cw_pkg\n'}
+[2.894141] (cw_pkg) StdoutLine: {'line': b'[ 78%] Generating Python code for ROS interfaces\n'}
+[2.903794] (-) TimerEvent: {}
+[3.003984] (-) TimerEvent: {}
+[3.104145] (-) TimerEvent: {}
+[3.204315] (-) TimerEvent: {}
+[3.304488] (-) TimerEvent: {}
+[3.404677] (-) TimerEvent: {}
+[3.439514] (cw_pkg) StdoutLine: {'line': b'[ 78%] Built target cw_pkg__py\n'}
+[3.457708] (cw_pkg) StdoutLine: {'line': b'[ 85%] Building C object CMakeFiles/cw_pkg__rosidl_generator_py.dir/rosidl_generator_py/cw_pkg/action/_count_until_s.c.o\n'}
+[3.457877] (cw_pkg) StdoutLine: {'line': b'[ 82%] Building C object CMakeFiles/cw_pkg__rosidl_generator_py.dir/rosidl_generator_py/cw_pkg/msg/_student_s.c.o\n'}
+[3.457945] (cw_pkg) StdoutLine: {'line': b'[ 85%] Building C object CMakeFiles/cw_pkg__rosidl_generator_py.dir/rosidl_generator_py/cw_pkg/srv/_add_two_ints_s.c.o\n'}
+[3.504831] (-) TimerEvent: {}
+[3.571053] (cw_pkg) StdoutLine: {'line': b'[ 87%] Linking C shared library rosidl_generator_py/cw_pkg/libcw_pkg__rosidl_generator_py.so\n'}
+[3.604970] (-) TimerEvent: {}
+[3.609023] (cw_pkg) StdoutLine: {'line': b'[ 87%] Built target cw_pkg__rosidl_generator_py\n'}
+[3.625816] (cw_pkg) StdoutLine: {'line': b'[ 89%] Building C object CMakeFiles/cw_pkg__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/cw_pkg/_cw_pkg_s.ep.rosidl_typesupport_c.c.o\n'}
+[3.625974] (cw_pkg) StdoutLine: {'line': b'[ 93%] Building C object CMakeFiles/cw_pkg__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/cw_pkg/_cw_pkg_s.ep.rosidl_typesupport_introspection_c.c.o\n'}
+[3.626056] (cw_pkg) StdoutLine: {'line': b'[ 93%] Building C object CMakeFiles/cw_pkg__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/cw_pkg/_cw_pkg_s.ep.rosidl_typesupport_fastrtps_c.c.o\n'}
+[3.705081] (-) TimerEvent: {}
+[3.707824] (cw_pkg) StdoutLine: {'line': b'[ 97%] Linking C shared library rosidl_generator_py/cw_pkg/cw_pkg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.707981] (cw_pkg) StdoutLine: {'line': b'[ 97%] Linking C shared library rosidl_generator_py/cw_pkg/cw_pkg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.710303] (cw_pkg) StdoutLine: {'line': b'[100%] Linking C shared library rosidl_generator_py/cw_pkg/cw_pkg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.740208] (cw_pkg) StdoutLine: {'line': b'[100%] Built target cw_pkg__rosidl_typesupport_fastrtps_c__pyext\n'}
+[3.740437] (cw_pkg) StdoutLine: {'line': b'[100%] Built target cw_pkg__rosidl_typesupport_c__pyext\n'}
+[3.745667] (cw_pkg) StdoutLine: {'line': b'[100%] Built target cw_pkg__rosidl_typesupport_introspection_c__pyext\n'}
+[3.755730] (cw_pkg) CommandEnded: {'returncode': 0}
+[3.756321] (cw_pkg) JobProgress: {'identifier': 'cw_pkg', 'progress': 'install'}
+[3.761995] (cw_pkg) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/cw/cw_ros_ws/build/cw_pkg'], 'cwd': '/home/cw/cw_ros_ws/build/cw_pkg', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('VSCODE_CWD', '/home/cw'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'cw'), ('LC_TIME', 'zh_CN.UTF-8'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/cw/.config/Code/clp/4841384af0eded2575184b05ab02e734.zh-cn/tcf.json","messagesFile":"/home/cw/.config/Code/clp/4841384af0eded2575184b05ab02e734.zh-cn/2901c5ac6db8a986a5666c3af51ff804d05af0d4/nls.messages.json","corruptMarkerFile":"/home/cw/.config/Code/clp/4841384af0eded2575184b05ab02e734.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"4841384af0eded2575184b05ab02e734.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/cw/.config/Code/clp/4841384af0eded2575184b05ab02e734.zh-cn/tcf.json","_cacheRoot":"/home/cw/.config/Code/clp/4841384af0eded2575184b05ab02e734.zh-cn","_resolvedLanguagePackCoreLocation":"/home/cw/.config/Code/clp/4841384af0eded2575184b05ab02e734.zh-cn/2901c5ac6db8a986a5666c3af51ff804d05af0d4","_corruptedFile":"/home/cw/.config/Code/clp/4841384af0eded2575184b05ab02e734.zh-cn/corrupted.info"}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('DEBUG', 'release'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:'), ('HOME', '/home/cw'), ('CHROME_DESKTOP', 'code.desktop'), ('DESKTOP_SESSION', 'ubuntu'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-f51d384c-1.10-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/github-desktop.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '2060'), ('LC_CTYPE', 'C.UTF-8'), ('SYSTEMD_EXEC_PID', '2252'), ('IM_CONFIG_CHECK_ENV', '1'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4875'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('VSCODE_L10N_BUNDLE_LOCATION', 'file:///home/cw/.vscode/extensions/ms-ceintl.vscode-language-pack-zh-hans-1.125.2026062000/translations/extensions/vscode.json-language-features.i18n.json'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'cw'), ('JOURNAL_STREAM', '8:10671'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('USERNAME', 'cw'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('PATH', '/opt/ros/humble/bin:/home/cw/.local/bin:/home/cw/.codex/tmp/arg0/codex-arg0WQecnE:/home/cw/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/cw/.vscode/extensions/openai.chatgpt-26.623.61825-linux-x64/bin/linux-x86_64'), ('SESSION_MANAGER', 'local/cw-Victus-by-HP-Laptop-16-d1xxx:@/tmp/.ICE-unix/2218,unix/cw-Victus-by-HP-Laptop-16-d1xxx:/tmp/.ICE-unix/2218'), ('INVOCATION_ID', '947b4720ed6f428eaf02ba82464a708a'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'C.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.13QWR3'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'Unity'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('CODEX_THREAD_ID', '019f12c1-f0dc-7b03-9fc7-d71dd17ca1a1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/cw/cw_ros_ws/build/cw_pkg'), ('VSCODE_CLI', '1'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/cw/.config/Code/CachedData/2901c5ac6db8a986a5666c3af51ff804d05af0d4'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('ELECTRON_NO_ATTACH_CONSOLE', '1'), ('LOCAL_GIT_DIRECTORY', '/usr/lib/github-desktop/resources/app/git'), ('VSCODE_PID', '8879'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[3.769839] (cw_pkg) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[3.770069] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/ament_index/resource_index/rosidl_interfaces/cw_pkg\n'}
+[3.770111] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg\n'}
+[3.770255] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action\n'}
+[3.770285] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail\n'}
+[3.770312] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__functions.c\n'}
+[3.770507] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__type_support.h\n'}
+[3.770536] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__functions.h\n'}
+[3.770696] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__struct.h\n'}
+[3.770888] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/count_until.h\n'}
+[3.770921] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv\n'}
+[3.770946] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail\n'}
+[3.771056] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__functions.h\n'}
+[3.771083] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__type_support.h\n'}
+[3.771217] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__functions.c\n'}
+[3.771247] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__struct.h\n'}
+[3.771350] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/add_two_ints.h\n'}
+[3.771419] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg\n'}
+[3.771447] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail\n'}
+[3.771523] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__functions.h\n'}
+[3.771549] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__struct.h\n'}
+[3.771619] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__type_support.h\n'}
+[3.771689] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__functions.c\n'}
+[3.771759] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/rosidl_generator_c__visibility_control.h\n'}
+[3.771834] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/student.h\n'}
+[3.772002] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/environment/library_path.sh\n'}
+[3.772107] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/environment/library_path.dsv\n'}
+[3.772246] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/lib/libcw_pkg__rosidl_generator_c.so\n'}
+[3.772578] (cw_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/cw/cw_ros_ws/install/cw_pkg/lib/libcw_pkg__rosidl_generator_c.so" to ""\n'}
+[3.772722] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg\n'}
+[3.772749] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action\n'}
+[3.772786] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail\n'}
+[3.772816] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__rosidl_typesupport_fastrtps_c.h\n'}
+[3.772903] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv\n'}
+[3.772933] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail\n'}
+[3.772963] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__rosidl_typesupport_fastrtps_c.h\n'}
+[3.773051] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg\n'}
+[3.773079] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail\n'}
+[3.773106] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__rosidl_typesupport_fastrtps_c.h\n'}
+[3.773182] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[3.773256] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/lib/libcw_pkg__rosidl_typesupport_fastrtps_c.so\n'}
+[3.773818] (cw_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/cw/cw_ros_ws/install/cw_pkg/lib/libcw_pkg__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[3.773850] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg\n'}
+[3.773877] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action\n'}
+[3.773904] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail\n'}
+[3.773932] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__builder.hpp\n'}
+[3.774008] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__type_support.hpp\n'}
+[3.774038] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__traits.hpp\n'}
+[3.774116] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__struct.hpp\n'}
+[3.774236] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/count_until.hpp\n'}
+[3.774387] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv\n'}
+[3.774414] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail\n'}
+[3.774442] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__builder.hpp\n'}
+[3.774546] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__type_support.hpp\n'}
+[3.774572] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__struct.hpp\n'}
+[3.774641] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__traits.hpp\n'}
+[3.774732] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/add_two_ints.hpp\n'}
+[3.774886] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg\n'}
+[3.775154] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[3.775184] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail\n'}
+[3.775211] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__type_support.hpp\n'}
+[3.775238] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__struct.hpp\n'}
+[3.775267] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__traits.hpp\n'}
+[3.775384] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__builder.hpp\n'}
+[3.775410] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/student.hpp\n'}
+[3.775437] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg\n'}
+[3.775508] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action\n'}
+[3.775536] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail\n'}
+[3.775562] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.775590] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/dds_fastrtps\n'}
+[3.775617] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv\n'}
+[3.775643] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail\n'}
+[3.775669] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/dds_fastrtps\n'}
+[3.775694] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.776125] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg\n'}
+[3.776178] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail\n'}
+[3.776206] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/dds_fastrtps\n'}
+[3.776275] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.776302] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[3.776349] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/lib/libcw_pkg__rosidl_typesupport_fastrtps_cpp.so\n'}
+[3.776377] (cw_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/cw/cw_ros_ws/install/cw_pkg/lib/libcw_pkg__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[3.776402] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg\n'}
+[3.776427] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action\n'}
+[3.776452] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail\n'}
+[3.776477] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__type_support.c\n'}
+[3.776504] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__rosidl_typesupport_introspection_c.h\n'}
+[3.776532] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv\n'}
+[3.776558] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail\n'}
+[3.776603] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__rosidl_typesupport_introspection_c.h\n'}
+[3.776630] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__type_support.c\n'}
+[3.776657] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg\n'}
+[3.776798] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail\n'}
+[3.776827] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__rosidl_typesupport_introspection_c.h\n'}
+[3.776870] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__type_support.c\n'}
+[3.776911] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[3.776979] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/lib/libcw_pkg__rosidl_typesupport_introspection_c.so\n'}
+[3.777023] (cw_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/cw/cw_ros_ws/install/cw_pkg/lib/libcw_pkg__rosidl_typesupport_introspection_c.so" to ""\n'}
+[3.777123] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/lib/libcw_pkg__rosidl_typesupport_c.so\n'}
+[3.777190] (cw_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/cw/cw_ros_ws/install/cw_pkg/lib/libcw_pkg__rosidl_typesupport_c.so" to ""\n'}
+[3.777235] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg\n'}
+[3.777337] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action\n'}
+[3.777404] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail\n'}
+[3.777443] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__type_support.cpp\n'}
+[3.777487] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/action/detail/count_until__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.777557] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv\n'}
+[3.777607] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail\n'}
+[3.777650] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.777697] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/srv/detail/add_two_ints__type_support.cpp\n'}
+[3.777741] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg\n'}
+[3.777781] (cw_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail\n'}
+[3.777836] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.777994] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/include/cw_pkg/cw_pkg/msg/detail/student__type_support.cpp\n'}
+[3.778076] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/lib/libcw_pkg__rosidl_typesupport_introspection_cpp.so\n'}
+[3.778163] (cw_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/cw/cw_ros_ws/install/cw_pkg/lib/libcw_pkg__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[3.778274] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/lib/libcw_pkg__rosidl_typesupport_cpp.so\n'}
+[3.778381] (cw_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/cw/cw_ros_ws/install/cw_pkg/lib/libcw_pkg__rosidl_typesupport_cpp.so" to ""\n'}
+[3.778499] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/environment/pythonpath.sh\n'}
+[3.778597] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/environment/pythonpath.dsv\n'}
+[3.778692] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg-0.0.1-py3.10.egg-info\n'}
+[3.778822] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg-0.0.1-py3.10.egg-info/dependency_links.txt\n'}
+[3.778934] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg-0.0.1-py3.10.egg-info/PKG-INFO\n'}
+[3.779034] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg-0.0.1-py3.10.egg-info/top_level.txt\n'}
+[3.779155] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg-0.0.1-py3.10.egg-info/SOURCES.txt\n'}
+[3.779291] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg\n'}
+[3.779402] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/cw_pkg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.779501] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/_cw_pkg_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[3.779561] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/action\n'}
+[3.779616] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/action/_count_until.py\n'}
+[3.779674] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/action/_count_until_s.c\n'}
+[3.779732] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/action/__init__.py\n'}
+[3.779797] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/cw_pkg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.779862] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/libcw_pkg__rosidl_generator_py.so\n'}
+[3.779923] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/cw_pkg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.779983] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/_cw_pkg_s.ep.rosidl_typesupport_c.c\n'}
+[3.780042] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/_cw_pkg_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[3.780101] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/__init__.py\n'}
+[3.780159] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/srv\n'}
+[3.780218] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/srv/_add_two_ints_s.c\n'}
+[3.780276] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/srv/_add_two_ints.py\n'}
+[3.780334] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/srv/__init__.py\n'}
+[3.780396] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/msg\n'}
+[3.780455] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/msg/_student_s.c\n'}
+[3.780513] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/msg/_student.py\n'}
+[3.780570] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/msg/__init__.py\n'}
+[3.805246] (-) TimerEvent: {}
+[3.813505] (cw_pkg) StdoutLine: {'line': b"Listing '/home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg'...\n"}
+[3.813646] (cw_pkg) StdoutLine: {'line': b"Compiling '/home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/__init__.py'...\n"}
+[3.813708] (cw_pkg) StdoutLine: {'line': b"Listing '/home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/action'...\n"}
+[3.813764] (cw_pkg) StdoutLine: {'line': b"Compiling '/home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/action/__init__.py'...\n"}
+[3.813830] (cw_pkg) StdoutLine: {'line': b"Compiling '/home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/action/_count_until.py'...\n"}
+[3.813885] (cw_pkg) StdoutLine: {'line': b"Listing '/home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/msg'...\n"}
+[3.813940] (cw_pkg) StdoutLine: {'line': b"Compiling '/home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/msg/__init__.py'...\n"}
+[3.813993] (cw_pkg) StdoutLine: {'line': b"Compiling '/home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/msg/_student.py'...\n"}
+[3.814046] (cw_pkg) StdoutLine: {'line': b"Listing '/home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/srv'...\n"}
+[3.814108] (cw_pkg) StdoutLine: {'line': b"Compiling '/home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/srv/__init__.py'...\n"}
+[3.814162] (cw_pkg) StdoutLine: {'line': b"Compiling '/home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/srv/_add_two_ints.py'...\n"}
+[3.816735] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/cw_pkg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.816995] (cw_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/cw_pkg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[3.817097] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/cw_pkg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.817183] (cw_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/cw_pkg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[3.817246] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/cw_pkg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.817349] (cw_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/cw/cw_ros_ws/install/cw_pkg/local/lib/python3.10/dist-packages/cw_pkg/cw_pkg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[3.817407] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/lib/libcw_pkg__rosidl_generator_py.so\n'}
+[3.817510] (cw_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/cw/cw_ros_ws/install/cw_pkg/lib/libcw_pkg__rosidl_generator_py.so" to ""\n'}
+[3.817613] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/msg/Student.idl\n'}
+[3.817696] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/srv/AddTwoInts.idl\n'}
+[3.817830] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/action/CountUntil.idl\n'}
+[3.817931] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/msg/Student.msg\n'}
+[3.817985] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/srv/AddTwoInts.srv\n'}
+[3.818064] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/srv/AddTwoInts_Request.msg\n'}
+[3.818119] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/srv/AddTwoInts_Response.msg\n'}
+[3.818174] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/action/CountUntil.action\n'}
+[3.818228] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/lib/cw_pkg/action_client.py\n'}
+[3.818334] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/lib/cw_pkg/action_server.py\n'}
+[3.818485] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/lib/cw_pkg/service_client.py\n'}
+[3.818582] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/lib/cw_pkg/service_server.py\n'}
+[3.818666] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/lib/cw_pkg/student_publisher.py\n'}
+[3.818770] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/lib/cw_pkg/student_subscriber.py\n'}
+[3.818847] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/launch\n'}
+[3.819009] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/launch/demo.launch.py\n'}
+[3.819068] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/ament_index/resource_index/package_run_dependencies/cw_pkg\n'}
+[3.819232] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/ament_index/resource_index/parent_prefix_path/cw_pkg\n'}
+[3.819317] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/environment/ament_prefix_path.sh\n'}
+[3.819376] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/environment/ament_prefix_path.dsv\n'}
+[3.819433] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/environment/path.sh\n'}
+[3.819516] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/environment/path.dsv\n'}
+[3.819616] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/local_setup.bash\n'}
+[3.819721] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/local_setup.sh\n'}
+[3.819832] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/local_setup.zsh\n'}
+[3.819938] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/local_setup.dsv\n'}
+[3.820039] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/package.dsv\n'}
+[3.820140] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/ament_index/resource_index/packages/cw_pkg\n'}
+[3.820244] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/export_cw_pkg__rosidl_generator_cExport.cmake\n'}
+[3.820349] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/export_cw_pkg__rosidl_generator_cExport-noconfig.cmake\n'}
+[3.820453] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/export_cw_pkg__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[3.820560] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/export_cw_pkg__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[3.820673] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/export_cw_pkg__rosidl_generator_cppExport.cmake\n'}
+[3.820791] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/export_cw_pkg__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[3.820857] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/export_cw_pkg__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[3.820919] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/cw_pkg__rosidl_typesupport_introspection_cExport.cmake\n'}
+[3.820976] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/cw_pkg__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[3.821034] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/cw_pkg__rosidl_typesupport_cExport.cmake\n'}
+[3.821092] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/cw_pkg__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[3.821150] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/cw_pkg__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[3.821209] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/cw_pkg__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[3.821272] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/cw_pkg__rosidl_typesupport_cppExport.cmake\n'}
+[3.821333] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/cw_pkg__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[3.821396] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/export_cw_pkg__rosidl_generator_pyExport.cmake\n'}
+[3.821459] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/export_cw_pkg__rosidl_generator_pyExport-noconfig.cmake\n'}
+[3.821519] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/rosidl_cmake-extras.cmake\n'}
+[3.821580] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[3.821641] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[3.821703] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[3.821822] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[3.822174] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[3.822475] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[3.822535] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/cw_pkgConfig.cmake\n'}
+[3.822593] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/cmake/cw_pkgConfig-version.cmake\n'}
+[3.822726] (cw_pkg) StdoutLine: {'line': b'-- Installing: /home/cw/cw_ros_ws/install/cw_pkg/share/cw_pkg/package.xml\n'}
+[3.822791] (cw_pkg) CommandEnded: {'returncode': 0}
+[3.838148] (cw_pkg) JobEnded: {'identifier': 'cw_pkg', 'rc': 0}
+[3.838420] (-) EventReactorShutdown: {}
